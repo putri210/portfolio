@@ -9,7 +9,7 @@
     <!-- font icons -->
     <link rel="stylesheet" href="assets/vendors/themify-icons/css/themify-icons.css">
     <!-- Bootstrap + Meyawo main styles -->
-	<link rel="stylesheet" href="assets/css/meyawo.css?v=20260810-11">
+	<link rel="stylesheet" href="assets/css/meyawo.css?v=20260810-13">
     <link rel="icon" type="image/png" href="assets/imgs/Putri-removebg.png">
     <style id="portfolio-skill-fix">
         #service .skills-marquee {
@@ -80,6 +80,9 @@
                 min-height: auto !important;
                 padding: 28px 10px 34px !important;
                 align-items: flex-start !important;
+                background-image: linear-gradient(180deg, #7894b6 0%, #dbe8f4 58%, #ffffff 100%) !important;
+                background-size: cover !important;
+                background-position: center top !important;
             }
 
             #home .about {
@@ -104,7 +107,7 @@
                 max-width: 100% !important;
                 padding-left: 0 !important;
                 padding-right: 0 !important;
-                padding-top: 210px !important;
+                padding-top: 128px !important;
             }
 
             #home .about-img-holder {
@@ -130,6 +133,19 @@
                 padding: 0 4px !important;
             }
         }
+        @media (max-width: 767.98px) {
+            body > header.header {
+                background: linear-gradient(180deg, #7894b6 0%, #dbe8f4 58%, #ffffff 100%) !important;
+                background-image: linear-gradient(180deg, #7894b6 0%, #dbe8f4 58%, #ffffff 100%) !important;
+                background-size: cover !important;
+                background-position: center top !important;
+            }
+
+            body > header.header .about .col-md-6:first-child {
+                padding-top: 128px !important;
+            }
+        }
+        /* mobile-hero-final-fix */
     </style>
 </head>
 <body data-spy="scroll" data-target=".navbar" data-offset="40" id="home">
