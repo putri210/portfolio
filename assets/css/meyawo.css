@@ -12440,3 +12440,82 @@ pre .code {
     font-size: 17px;
   }
 }
+/* Mobile hero override */
+@media (max-width: 767.98px) {
+  body > header.header {
+    height: auto !important;
+    min-height: auto !important;
+    padding: 28px 10px 34px !important;
+    align-items: flex-start !important;
+    background: linear-gradient(180deg, #7894b6 0%, #dbe8f4 58%, #ffffff 100%) !important;
+    background-image: linear-gradient(180deg, #7894b6 0%, #dbe8f4 58%, #ffffff 100%) !important;
+    background-size: cover !important;
+    background-position: center top !important;
+  }
+
+  body > header.header .about {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  body > header.header .about > .row {
+    display: block !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    padding-top: 0 !important;
+  }
+
+  body > header.header .about .col-md-6:first-child {
+    display: flex !important;
+    justify-content: center !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    padding-top: 128px !important;
+  }
+
+  body > header.header .about-img-holder {
+    width: 145px !important;
+    min-width: 0 !important;
+    max-width: 48vw !important;
+    height: auto !important;
+    overflow: visible !important;
+    margin: 0 auto 14px !important;
+  }
+
+  body > header.header .about-img-holder .about-img {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    object-fit: contain !important;
+    object-position: center top !important;
+    margin-bottom: 0 !important;
+  }
+
+  body > header.header .about-caption {
+    padding: 0 4px !important;
+  }
+}
+/* End mobile hero override */
+/* Portfolio content */
+.portfolio-copy,
+.portfolio-copy p,
+.portfolio-copy li {
+  font-weight: 400;
+}
+
+.portfolio-copy p {
+  margin-bottom: 14px;
+}
+
+.portfolio-copy ul {
+  margin: 0;
+  padding-left: 22px;
+}
+
+.portfolio-copy li {
+  margin-bottom: 6px;
+}
