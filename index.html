@@ -9,8 +9,128 @@
     <!-- font icons -->
     <link rel="stylesheet" href="assets/vendors/themify-icons/css/themify-icons.css">
     <!-- Bootstrap + Meyawo main styles -->
-	<link rel="stylesheet" href="assets/css/meyawo.css">
+	<link rel="stylesheet" href="assets/css/meyawo.css?v=20260810-11">
     <link rel="icon" type="image/png" href="assets/imgs/Putri-removebg.png">
+    <style id="portfolio-skill-fix">
+        #service .skills-marquee {
+            overflow: hidden !important;
+            padding: 4px 0 !important;
+        }
+
+        #service .skills-row {
+            overflow: hidden !important;
+            margin: 8px 0 !important;
+            height: 46px !important;
+        }
+
+        #service .skills-track {
+            display: flex !important;
+            align-items: center !important;
+            width: max-content !important;
+            gap: 24px !important;
+        }
+
+        #service .skill-item {
+            display: inline-flex !important;
+            align-items: center !important;
+            gap: 8px !important;
+            padding: 4px 2px !important;
+            min-width: auto !important;
+            border: 0 !important;
+            box-shadow: none !important;
+            background: transparent !important;
+        }
+
+        #service .skill-item > img {
+            width: 32px !important;
+            max-width: 32px !important;
+            height: 32px !important;
+            max-height: 32px !important;
+            object-fit: contain !important;
+            display: block !important;
+            flex: 0 0 32px !important;
+        }
+
+        #service .skill-item > span {
+            font-size: 14px !important;
+            line-height: 1.2 !important;
+            white-space: nowrap !important;
+        }
+
+        @media (max-width: 767.98px) {
+            #service .skills-row {
+                height: 40px !important;
+            }
+
+            #service .skill-item > img {
+                width: 26px !important;
+                max-width: 26px !important;
+                height: 26px !important;
+                max-height: 26px !important;
+                flex-basis: 26px !important;
+            }
+
+            #service .skill-item > span {
+                font-size: 13px !important;
+            }
+        }
+        @media (max-width: 767.98px) {
+            #home.header {
+                height: auto !important;
+                min-height: auto !important;
+                padding: 28px 10px 34px !important;
+                align-items: flex-start !important;
+            }
+
+            #home .about {
+                display: block !important;
+                width: 100% !important;
+                max-width: 100% !important;
+            }
+
+            #home .about .row {
+                display: block !important;
+                margin-left: 0 !important;
+                margin-right: 0 !important;
+            }
+            body > header#home .about > .row {
+                padding-top: 0 !important;
+            }
+
+            #home .about .col-md-6:first-child {
+                display: flex !important;
+                justify-content: center !important;
+                width: 100% !important;
+                max-width: 100% !important;
+                padding-left: 0 !important;
+                padding-right: 0 !important;
+                padding-top: 210px !important;
+            }
+
+            #home .about-img-holder {
+                width: 145px !important;
+                min-width: 0 !important;
+                max-width: 48vw !important;
+                height: auto !important;
+                overflow: visible !important;
+                margin: 0 auto 14px !important;
+            }
+
+            #home .about-img-holder .about-img {
+                display: block !important;
+                width: 100% !important;
+                height: auto !important;
+                max-height: none !important;
+                object-fit: contain !important;
+                object-position: center top !important;
+                margin-bottom: 0 !important;
+            }
+
+            #home .about-caption {
+                padding: 0 4px !important;
+            }
+        }
+    </style>
 </head>
 <body data-spy="scroll" data-target=".navbar" data-offset="40" id="home">
 
@@ -19,26 +139,26 @@
             <a class="logo" href="#">Anggraeni Eka Putri</a>         
             <ul class="nav">
                 <li class="item">
-                    <a class="link" href="#home">Home</a>
+                    <a class="link" href="#about">Tentang Saya</a>
                 </li>
                 <li class="item">
-                    <a class="link" href="#about">About</a>
+                    <a class="link" href="#riwayat_akademis">Akademis</a>
+                </li>
+                <li class="item">
+                    <a class="link" href="#karir_profesional">Karir</a>
+                </li>
+                <li class="item">
+                    <a class="link" href="#keahlian_dan_kemampuan">Keahlian</a>
                 </li>
                 <li class="item">
                     <a class="link" href="#portfolio">Portfolio</a>
                 </li>
                 <li class="item">
-                    <a class="link" href="#testmonial">Testmonial</a>
+                    <a class="link" href="#contact">Kontak</a>
                 </li>
-                <li class="item">
-                    <a class="link" href="#blog">Blog</a>
-                </li>
-                <li class="item">
-                    <a class="link" href="#contact">Contact</a>
-                </li>
-                <li class="item ml-md-3">
+                <!-- <li class="item ml-md-3">
                     <a href="components.html" class="btn btn-primary">Components</a>
-                </li>
+                </li> -->
             </ul>
             <a href="javascript:void(0)" id="nav-toggle" class="hamburger hamburger--elastic">
                 <div class="hamburger-box">
@@ -48,10 +168,10 @@
         </div>          
     </nav>
 
-    <header id="home" class="header">
+    <header id="about" class="header">
         <div class="about">
             
-            <div class="row">
+            <div class="row" style="margin-right: 0px;margin-left: 0px;">
                 <div class="col-md-6" style="display: flex; justify-content: flex-end;">
                     <div class="about-img-holder">
                         <img src="assets/imgs/AnggraeniEkaPutri2.png" class="about-img" alt="Anggraeni Eka Putri">
@@ -59,14 +179,14 @@
                 </div>
                 <div class="col-md-6">
                     <div class="about-caption">
-                        <h1 class="section-title mb-3">Anggraeni Eka Putri</h1>
+                        <h1 class="contact-title mb-3">Anggraeni Eka Putri</h1>
                         <p>
                             Saya adalah seorang profesional di bidang teknologi informasi dengan keahlian dalam pengembangan perangkat lunak 
                             menggunakan <b>PHP (CodeIgniter)</b>, <b>Java</b>, dan <b>Delphi</b>. Berpengalaman dalam pengolahan database menggunakan 
                             <b>MySQL</b> dan <b>PostgreSQL</b>, serta memahami konsep <b>Unified Modeling Language (UML)</b> dan analisis bisnis proses.
                         </p>
                         <p>
-                            Dengan latar belakang pendidikan <b>Magister Ilmu Komputer</b> dari Universitas Budi Luhur dan pengalaman lebih dari lima tahun 
+                            Dengan latar belakang pendidikan <b>Magister Ilmu Komputer</b> dari Universitas Budi Luhur dan pengalaman lebih dari delapan tahun 
                             sebagai programmer di sektor kesehatan dan industri teknologi, saya terbiasa bekerja dengan sistem yang kompleks dan 
                             memastikan performa aplikasi tetap optimal.
                         </p>
@@ -83,39 +203,12 @@
                     </div>
                 </div>
             </div>
-
-            <!-- <div class="about-img-holder" style="margin-left: 300px;">
-                <img src="assets/imgs/AnggraeniEkaPutri2.png" class="about-img" alt="Download free bootstrap 4 landing page, free boootstrap 4 templates, Download free bootstrap 4.1 landing page, free boootstrap 4.1.1 templates, meyawo Landing page">
-            </div>
-            <div class="about-caption"  style="margin-right: 300px;">
-                <h1 class="section-title mb-3">Anggraeni Eka Putri</h1>
-                <p>
-                    Saya adalah seorang profesional di bidang teknologi informasi dengan keahlian dalam pengembangan perangkat lunak 
-                    menggunakan <b>PHP (CodeIgniter)</b>, <b>Java</b>, dan <b>Delphi</b>. Berpengalaman dalam pengolahan database menggunakan 
-                    <b>MySQL</b> dan <b>PostgreSQL</b>, serta memahami konsep <b>Unified Modeling Language (UML)</b> dan analisis bisnis proses.
-                </p>
-                <p>
-                    Dengan latar belakang pendidikan <b>Magister Ilmu Komputer</b> dari Universitas Budi Luhur dan pengalaman lebih dari lima tahun 
-                    sebagai programmer di sektor kesehatan dan industri teknologi, saya terbiasa bekerja dengan sistem yang kompleks dan 
-                    memastikan performa aplikasi tetap optimal.
-                </p>
-                <p>
-                    Selain itu, saya juga memiliki keterampilan dalam pengoperasian <b>Microsoft Office</b>, termasuk Word, Excel, PowerPoint, 
-                    dan Visio, untuk mendukung kebutuhan dokumentasi dan presentasi proyek.
-                </p>
-                <p>
-                    Saya memiliki semangat untuk terus belajar dan berkembang dalam dunia teknologi, serta mampu bekerja secara kolaboratif dalam 
-                    tim maupun secara mandiri. Dengan pengalaman organisasi sebagai sekretaris dan humas di lingkungan akademik, saya juga memiliki 
-                    keterampilan komunikasi dan manajemen yang baik untuk menunjang keberhasilan proyek.
-                </p>                    
-                <button class="btn-rounded btn btn-outline-primary mt-4">Download CV</button>
-            </div>               -->
         </div>
     </header>
-    
-    <section class="section" id="testmonial">
+
+    <section class="section" id="riwayat_akademis">
         <div class="container text-center">
-            <h6 class="section-title mb-6">Riwayat Akademis</h6>
+            <h6 class="contact-title mb-6">Riwayat Akademis</h6>
             <div class="row">
                 <div class="col-md-6">
                     <div class="testimonial-card">
@@ -143,9 +236,9 @@
         </div>
     </section>
 
-    <section class="section" id="testmonial">
+    <section class="section" id="karir_profesional">
         <div class="container text-center">
-            <h6 class="section-title mb-6">Karier Profesional</h6>
+            <h6 class="contact-title mb-6">Karier Profesional</h6>
             <div class="row">
                 <div class="col-md-6">
                     <div class="testimonial-card">
@@ -173,110 +266,47 @@
         </div>
     </section>
     
-    <section class="section" id="service">
+    <section class="section skills-section" id="keahlian_dan_kemampuan">
         <div class="container text-center">
-            <h6 class="section-title mb-6">Keahlian dan Kemampuan</h6>
-            <!-- row -->
-            <div class="row">
-                <div class="col-md-6 col-lg-3">
-                    <div class="service-card">
-                        <div class="body">
-                            <img src="assets/imgs/php_logo.png" alt="PHP" class="icon">
-                            <h6 class="title">PHP</h6>
-                            <p class="subtitle"></p>
-                       
-                        </div>
+            <h6 class="contact-title mb-6">Keahlian dan Kemampuan</h6>
+            <div class="skills-marquee" aria-label="Daftar keahlian dan kemampuan">
+                <div class="skills-row">
+                    <div class="skills-track">
+                        <div class="skill-item"><img src="assets/imgs/php_logo.png" alt="PHP"><span>PHP</span></div>
+                        <div class="skill-item"><img src="assets/imgs/codeigniter_logo.svg" alt="Codeigniter"><span>Codeigniter</span></div>
+                        <div class="skill-item"><img src="assets/imgs/css_logo.png" alt="CSS"><span>CSS</span></div>
+                        <div class="skill-item"><img src="assets/imgs/delphi_logo.svg" alt="Delphi"><span>Delphi</span></div>
+                        <div class="skill-item"><img src="assets/imgs/html_logo.png" alt="HTML"><span>HTML</span></div>
+                        <div class="skill-item"><img src="assets/imgs/java_logo.png" alt="Java"><span>Java</span></div>
+                        <div class="skill-item"><img src="assets/imgs/php_logo.png" alt="" aria-hidden="true"><span>PHP</span></div>
+                        <div class="skill-item"><img src="assets/imgs/codeigniter_logo.svg" alt="" aria-hidden="true"><span>Codeigniter</span></div>
+                        <div class="skill-item"><img src="assets/imgs/css_logo.png" alt="" aria-hidden="true"><span>CSS</span></div>
+                        <div class="skill-item"><img src="assets/imgs/delphi_logo.svg" alt="" aria-hidden="true"><span>Delphi</span></div>
+                        <div class="skill-item"><img src="assets/imgs/html_logo.png" alt="" aria-hidden="true"><span>HTML</span></div>
+                        <div class="skill-item"><img src="assets/imgs/java_logo.png" alt="" aria-hidden="true"><span>Java</span></div>
                     </div>
                 </div>
-                <div class="col-md-6 col-lg-3">
-                    <div class="service-card">
-                        <div class="body">
-                            <img src="assets/imgs/codeigniter_logo.svg" alt="Codeigniter" class="icon">
-                            <h6 class="title">Codeigniter</h6>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-3">
-                    <div class="service-card">
-                        <div class="body">
-                            <img src="assets/imgs/css_logo.png" alt="CSS" class="icon">
-                            <h6 class="title">CSS</h6>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-3">
-                    <div class="service-card">
-                        <div class="body">
-                            <img src="assets/imgs/delphi_logo.svg" alt="Delphi" class="icon">
-                            <h6 class="title">Delphi</h6>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-3">
-                    <div class="service-card">
-                        <div class="body">
-                            <img src="assets/imgs/html_logo.png" alt="HTML" class="icon">
-                            <h6 class="title">HTML</h6>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-3">
-                    <div class="service-card">
-                        <div class="body">
-                            <img src="assets/imgs/java_logo.png" alt="Java" class="icon">
-                            <h6 class="title">Java</h6>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-3">
-                    <div class="service-card">
-                        <div class="body">
-                            <img src="assets/imgs/javascript_logo.png" alt="Javascript" class="icon">
-                            <h6 class="title">Javascript</h6>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-3">
-                    <div class="service-card">
-                        <div class="body">
-                            <img src="assets/imgs/jquery_logo.webp" alt="jQuery" class="icon">
-                            <h6 class="title">jQuery</h6>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-3">
-                    <div class="service-card">
-                        <div class="body">
-                            <img src="assets/imgs/mysql_logo.png" alt="MySQL" class="icon">
-                            <h6 class="title">MySQL</h6>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-3">
-                    <div class="service-card">
-                        <div class="body">
-                            <img src="assets/imgs/postgresql_logo.png" alt="PostgreSQL" class="icon">
-                            <h6 class="title">PostgreSQL</h6>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-3">
-                    <div class="service-card">
-                        <div class="body">
-                            <img src="assets/imgs/uml_logo.png" alt="UML" class="icon">
-                            <h6 class="title">UML</h6>
-                        </div>
+                <div class="skills-row skills-row-reverse">
+                    <div class="skills-track">
+                        <div class="skill-item"><img src="assets/imgs/javascript_logo.png" alt="Javascript"><span>Javascript</span></div>
+                        <div class="skill-item"><img src="assets/imgs/jquery_logo.webp" alt="jQuery"><span>jQuery</span></div>
+                        <div class="skill-item"><img src="assets/imgs/mysql_logo.png" alt="MySQL"><span>MySQL</span></div>
+                        <div class="skill-item"><img src="assets/imgs/postgresql_logo.png" alt="PostgreSQL"><span>PostgreSQL</span></div>
+                        <div class="skill-item"><img src="assets/imgs/uml_logo.png" alt="UML"><span>UML</span></div>
+                        <div class="skill-item"><img src="assets/imgs/javascript_logo.png" alt="" aria-hidden="true"><span>Javascript</span></div>
+                        <div class="skill-item"><img src="assets/imgs/jquery_logo.webp" alt="" aria-hidden="true"><span>jQuery</span></div>
+                        <div class="skill-item"><img src="assets/imgs/mysql_logo.png" alt="" aria-hidden="true"><span>MySQL</span></div>
+                        <div class="skill-item"><img src="assets/imgs/postgresql_logo.png" alt="" aria-hidden="true"><span>PostgreSQL</span></div>
+                        <div class="skill-item"><img src="assets/imgs/uml_logo.png" alt="" aria-hidden="true"><span>UML</span></div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
-
-    <section class="section" id="blog">
+    <section class="section" id="portfolio">
         <!-- container -->
         <div class="container text-center">
-            <p class="section-subtitle">Recent Posts?</p>
-            <h6 class="section-title mb-6">Blog</h6>
+            <h6 class="contact-title mb-6">Portfolio</h6>
             <!-- blog-wrapper -->
             <div class="blog-card">
                 <div class="blog-card-header">
@@ -284,12 +314,6 @@
                 </div>
                 <div class="blog-card-body">
                     <h5 class="blog-card-title">Consectetur adipisicing elit</h6>
-
-                    <p class="blog-card-caption">
-                        <a href="#">By: Admin</a>
-                        <a href="#"><i class="ti-heart text-danger"></i> 234</a>
-                        <a href="#"><i class="ti-comment"></i> 123</a>
-                    </p>
                     <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Amet nesciunt qui sit velit delectus voluptates, repellat ipsum culpa id deleniti. Rerum debitis facilis accusantium neque numquam mollitia modi quasi distinctio.</p>
 
                     <p><b>Necessitatibus nihil impedit! Ex nisi eveniet, dolor aliquid consequuntur repudiandae.</b></p>
@@ -298,67 +322,39 @@
                     <a href="#" class="blog-card-link">Read more <i class="ti-angle-double-right"></i></a>
                 </div>
             </div><!-- end of blog wrapper -->
-
-            <!-- blog-wrapper -->
-            <div class="blog-card">
-                <div class="blog-card-header">
-                    <img src="assets/imgs/img-2.jpg" class="blog-card-img" alt="Download free bootstrap 4 landing page, free boootstrap 4 templates, Download free bootstrap 4.1 landing page, free boootstrap 4.1.1 templates, meyawo Landing page">
-                </div>
-                <div class="blog-card-body">
-                    <h5 class="blog-card-title">Explicabo illo</h6>
-
-                    <p class="blog-card-caption">
-                        <a href="#">By: Admin</a>
-                        <a href="#"><i class="ti-heart text-danger"></i> 456</a>
-                        <a href="#"><i class="ti-comment"></i> 264</a>
-                    </p>
-                    
-                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Impedit excepturi laborum enim, vitae ipsam atque eum, ad iusto consequuntur voluptas, esse doloribus. Perferendis porro quisquam vitae exercitationem aliquid, minus eos laborum repudiandae, cumque debitis iusto omnis praesentium? Laborum placeat sit adipisci illum tempore maxime, esse qui quae? Molestias excepturi corporis similique doloribus. Esse vitae earum architecto nulla non dolores illum at perspiciatis quod, et deleniti cupiditate reiciendis harum facere, delectus eum commodi soluta distinctio sit repudiandae possimus sunt. Ipsum, rem.</p>
-
-                    <a href="#" class="blog-card-link">Read more <i class="ti-angle-double-right"></i></a>
-                </div>
-            </div><!-- end of blog wrapper -->
-
         </div><!-- end of container -->
     </section><!-- end of blog section -->
 
+
     <!-- contact section -->
-    <section class="section" id="contact">
+    <section class="section contact-section" id="contact">
         <div class="container text-center">
-            <p class="section-subtitle">How can you communicate?</p>
-            <h6 class="section-title mb-5">Contact Me</h6>
-            <!-- contact form -->
-            <form action="" class="contact-form col-md-10 col-lg-8 m-auto">
-                <div class="form-row">
-                    <div class="form-group col-sm-6">
-                        <input type="text" size="50" class="form-control" placeholder="Your Name" required>                 
-                    </div>
-                    <div class="form-group col-sm-6">
-                        <input type="email" class="form-control" placeholder="Enter Email"requried>                 
-                    </div>
-                    <div class="form-group col-sm-12">
-                        <textarea name="comment" id="comment" rows="6"   class="form-control" placeholder="Write Something"></textarea>
-                    </div>
-                    <div class="form-group col-sm-12 mt-3">
-                        <input type="submit" value="Send Message" class="btn btn-outline-primary rounded">                  
-                    </div>
-                </div>  
-            </form><!-- end of contact form -->
-        </div><!-- end of container -->
-    </section><!-- end of contact section -->
+            <p class="contact-kicker">Kontak</p>
+            <h6 class="contact-title">Hubungi Saya</h6>
+            <div class="contact-social-links" aria-label="Kontak Anggraeni Eka Putri">
+                <a href="http://wa.me/6281311123219" class="contact-social-link" target="_blank" rel="noopener" aria-label="WhatsApp">
+                    <i class="ti-mobile"></i>
+                </a>
+                <a href="mailto:putri.anggraeni.eka@gmail.com" class="contact-social-link" aria-label="Email">
+                    <i class="ti-email"></i>
+                </a>
+                <a href="https://www.instagram.com/putri.aep/" class="contact-social-link" target="_blank" rel="noopener" aria-label="Instagram">
+                    <i class="ti-instagram"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/anggraeni-eka-putri-194ab8120" class="contact-social-link" target="_blank" rel="noopener" aria-label="LinkedIn">
+                    <i class="ti-linkedin"></i>
+                </a>
+                <a href="https://twitter.com/putri_aep_?t=rGSwEImqrfDa4WNcrs0Xlw&s=08" class="contact-social-link" target="_blank" rel="noopener" aria-label="Twitter">
+                    <i class="ti-twitter-alt"></i>
+                </a>
+            </div>
+        </div>
+    </section>
 
     <!-- footer -->
     <div class="container">
         <footer class="footer">       
-            <!-- <p class="mb-0">Copyright <script>document.write(new Date().getFullYear())</script> &copy; <a href="http://www.devcrud.com">DevCRUD</a></p> -->
-            <div class="social-links text-right m-auto ml-sm-auto">
-                <a href="javascript:void(0)" class="link"><i class="ti-facebook"></i></a>
-                <a href="javascript:void(0)" class="link"><i class="ti-twitter-alt"></i></a>
-                <a href="javascript:void(0)" class="link"><i class="ti-google"></i></a>
-                <a href="javascript:void(0)" class="link"><i class="ti-pinterest-alt"></i></a>
-                <a href="javascript:void(0)" class="link"><i class="ti-instagram"></i></a>
-                <a href="javascript:void(0)" class="link"><i class="ti-rss"></i></a>
-            </div>
+           
         </footer>
     </div> <!-- end of page footer -->
 	
